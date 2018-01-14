@@ -25,3 +25,5 @@ Puppet2はマイクロフォン入力に合わせて口をパクパクする生�
 - [Puppet(version-1)からの変更点](Puppet(version-1)からの変更点)
 - [doppeLからの変更点](doppeLからの変更点)
 - [謝辞](謝辞)
+
+ご意見などは[コミュニティ](http://com.nicovideo.jp/community/co3761937)の掲示板へどうぞ。
