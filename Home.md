@@ -1,3 +1,7 @@
+Puppet2はマイクロフォン入力に合わせて口をパクパクする生放送向けマスコットアプリです。
+
+![action](https://s3-ap-northeast-1.amazonaws.com/puppet.dev/wiki-images/action.gif)
+
 - [動作環境](動作環境)
 - [インストール](インストール)
 - [使用方法](使用方法)
