@@ -1,6 +1,6 @@
-Puppet2はマイクロフォン入力に合わせて口をパクパクする生放送向けマスコットアプリです。
+Puppet3はマイクロフォン、読み上げアプリ、通話アプリなどの音声に合わせて口をパクパクする生放送向けマスコットアプリです。
 
-![action](https://s3-ap-northeast-1.amazonaws.com/puppet.dev/wiki-images/action.gif)
+![action](https://s3-ap-northeast-1.amazonaws.com/puppet.dev/puppet3-wiki/action.gif)
 
 - [動作環境](動作環境)
 - [インストール](インストール)
@@ -22,7 +22,7 @@ Puppet2はマイクロフォン入力に合わせて口をパクパクする生�
 - [OBSによるキャプチャ](OBSによるキャプチャ)
   - [クロマキー（背景透過）](OBSによるキャプチャ#クロマキー（背景透過）)
 - [ライセンス](ライセンス)
-- [Puppet(version-1)からの変更点](Puppet(version-1)からの変更点)
+- [Puppet2からの変更点](Puppet2からの変更点)
 - [doppeLからの変更点](doppeLからの変更点)
 - [謝辞](謝辞)
 - [トラブルシューティング](トラブルシューティング)
