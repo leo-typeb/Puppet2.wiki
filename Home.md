@@ -1,4 +1,12 @@
-Puppet3はマイクロフォンの音声に合わせて口をパクパクする生放送向けマスコットアプリです。
+**最新版のPuppet3はこちらです**
+
+https://github.com/leo-typeb/Puppet3/wiki
+
+---
+
+# Puppet2
+
+Puppet2はマイクロフォンの音声に合わせて口をパクパクする生放送向けマスコットアプリです。
 
 ![action](https://s3-ap-northeast-1.amazonaws.com/puppet.dev/wiki-images/action.gif)
 
